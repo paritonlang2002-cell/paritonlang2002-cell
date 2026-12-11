@@ -40,16 +40,3 @@
 - 🔍 **Peer & Solutions Reviewer:** Technical Reviewer for **IEEE ICAIMS 2026** and **IEEE HKN Flagship Conference 2026**; Global Solutions Reviewer for **MIT Solve**.
 
 ---
-
-### 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://vercel.app" height="165" alt="GitHub Stats" />
-  <img src="https://vercel.app" height="165" alt="Top Languages" />
-</div>
-
----
-
-<div align="center">
-  <i>"Knowledge grows when it is shared openly. Feel free to explore, fork, and learn from any repository!"</i>
-</div>
