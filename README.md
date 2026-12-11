@@ -5,9 +5,9 @@
 # Hi there, I'm Pariton Langpoklakpam 👋
 ### Independent Researcher | Science Communicator | Open-Source EdTech Builder
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![GitHub Repositories](https://shields.io)](https://github.com)
-[![IEEE Author](https://shields.io)](#research--academic-credentials)
+[![LinkedIn](https://www.linkedin.com/in/pariton-langpoklakpam-a05b88364/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B6ICjR030RXGWWHZAICIEOA%3D%3D)
+[![GitHub Repositories](https://github.com/paritonlang2002-cell)
+[![IEEE Author](https://ieeexplore.ieee.org/author/989791787550380)
 
 *Turning complex physics, AI, and STEM concepts into interactive browser-based simulations.*
 
