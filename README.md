@@ -5,9 +5,6 @@
 # Hi there, I'm Pariton Langpoklakpam 👋
 ### Independent Researcher | Science Communicator | Open-Source EdTech Builder
 
-[![LinkedIn](https://www.linkedin.com/in/pariton-langpoklakpam-a05b88364/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B6ICjR030RXGWWHZAICIEOA%3D%3D)
-[![GitHub Repositories](https://github.com/paritonlang2002-cell)
-[![IEEE Author](https://ieeexplore.ieee.org/author/989791787550380)
 
 *Turning complex physics, AI, and STEM concepts into interactive browser-based simulations.*
 
@@ -22,16 +19,6 @@
 - 🌍 **Open Science & Community:** Citizen scientist contributing to **NASA**, **Zooniverse**, and **CERN's ATLAS Collaboration (HYPATIA)**, plus an active **Wikipedia Editor** (500+ edits).
 
 ---
-
-### 🛠️ Tech Stack & Tools
-
-<p align="left">
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="GitHub Pages" />
-</p>
 
 ---
 
