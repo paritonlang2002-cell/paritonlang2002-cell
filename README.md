@@ -1,53 +1,46 @@
-```html
 <div align="center">
 
 # PARITON LANGPOKLAKPAM
 
-### Independent Researcher | Science Communicator | Open-Source EdTech Builder
+### Independent Researcher &nbsp;|&nbsp; Science Communicator &nbsp;|&nbsp; Open-Source EdTech Builder
 
 *Turning complex physics, AI, and STEM concepts into interactive browser-based simulations.*
 
 <br>
 
-<a href="https://www.linkedin.com/in/pariton-langpoklakpam-a05b88364/">
-  <img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="https://orcid.org/0009-0002-7852-5387">
-  <img src="https://img.shields.io/badge/ORCID-0009--0002--7852--5387-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID">
-</a>
+<a href="https://www.linkedin.com/in/pariton-langpoklakpam-a05b88364/"><img src="https://img.shields.io/badge/LINKEDIN-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://orcid.org/0009-0002-7852-5387"><img src="https://img.shields.io/badge/ORCID-0009--0002--7852--5387-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
+<a href="https://github.com/paritonlang2002-cell"><img src="https://img.shields.io/badge/GITHUB-Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 <br>
-<br>
 
-<img src="https://img.shields.io/badge/Focus-Artificial_Intelligence-2563EB?style=flat-square">
-<img src="https://img.shields.io/badge/Domain-Physics_%26_STEM-0D9488?style=flat-square">
-<img src="https://img.shields.io/badge/Building-Open_Source-475569?style=flat-square">
+<img src="https://img.shields.io/badge/INTERESTS-Artificial_Intelligence-2563EB?style=flat-square">
+<img src="https://img.shields.io/badge/DOMAIN-Physics_%26_STEM-0D9488?style=flat-square">
+<img src="https://img.shields.io/badge/APPROACH-Open_Science-64748B?style=flat-square">
 
 </div>
 
 ---
 
-## ABOUT ME
+<h3 align="center">01 &nbsp; / &nbsp; ABOUT ME</h3>
 
-- 🎓 **Academic Background:** B.Sc. (First Class Honours) in Physics from Manipur University. Based in Imphal, Manipur, India.
+- 🎓 **Academic Background:** B.Sc. (First Class Honours) in Physics from Manipur University, based in Imphal, Manipur, India.
 - 🔭 **Focus Areas:** Artificial Intelligence, Science Communication, EdTech, and Sustainable Technologies.
 - 🏫 **Educator Mindset:** Former Science & Mathematics guest teacher at Nongpok Maheikol School and private tutor for grades 6–10, passionate about visual, hands-on learning.
 - 🌍 **Open Science & Community:** Citizen scientist contributing to **NASA**, **Zooniverse**, and **CERN's ATLAS Collaboration (HYPATIA)**, plus an active **Wikipedia Editor** with 500+ edits.
 
 ---
 
-## OPEN-SOURCE PROJECTS
+<h3 align="center">02 &nbsp; / &nbsp; FEATURED OPEN-SOURCE PROJECTS</h3>
 
-<div align="center">
-
-**100+ Repositories | Interactive Science | Educational Technology**
-
-</div>
+<p align="center">
+<b>100+ Repositories</b> &nbsp;·&nbsp; Interactive Simulations &nbsp;·&nbsp; Educational Technology
+</p>
 
 <table>
 <thead>
 <tr>
-<th align="left">DOMAIN</th>
+<th align="left">CATEGORY</th>
 <th align="left">PROJECT</th>
 <th align="left">DESCRIPTION</th>
 </tr>
@@ -88,11 +81,12 @@
 
 ---
 
-## RESEARCH & ACADEMIC CREDENTIALS
+<h3 align="center">03 &nbsp; / &nbsp; RESEARCH & ACADEMIC CREDENTIALS</h3>
 
 <table>
+<tbody>
 <tr>
-<td width="25%"><b>PUBLICATIONS</b></td>
+<td width="23%"><b>PUBLICATIONS</b></td>
 <td>Articles on <i>Prompt Injection</i> (<b>IEEE Feedforward Magazine</b>, IEEE CS Santa Clara Valley) and <i>Agentic AI</i> (<b>IEEE Potentials Magazine</b>).</td>
 </tr>
 <tr>
@@ -103,29 +97,25 @@
 <td><b>GLOBAL INNOVATION</b></td>
 <td>Global Solutions Reviewer for <b>MIT Solve</b>, evaluating innovative solutions addressing global challenges.</td>
 </tr>
+</tbody>
 </table>
 
 ---
 
-## CONNECT & RESEARCH PROFILES
+<h3 align="center">04 &nbsp; / &nbsp; CONNECT & RESEARCH PROFILES</h3>
 
 <div align="center">
 
-<a href="https://github.com/paritonlang2002-cell">
-<img src="https://img.shields.io/badge/GitHub-Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-<a href="https://www.linkedin.com/in/pariton-langpoklakpam-a05b88364/">
-<img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="https://orcid.org/0009-0002-7852-5387">
-<img src="https://img.shields.io/badge/ORCID-Research_Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID">
-</a>
+<a href="https://github.com/paritonlang2002-cell"><img src="https://img.shields.io/badge/GitHub-Explore_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+
+<a href="https://www.linkedin.com/in/pariton-langpoklakpam-a05b88364/"><img src="https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+
+<a href="https://orcid.org/0009-0002-7852-5387"><img src="https://img.shields.io/badge/ORCID-Research_Identity-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
 
 <br>
 <br>
 
-*Exploring Science. Advancing Knowledge. Building for Impact.*
+**EXPLORING SCIENCE &nbsp;·&nbsp; ADVANCING KNOWLEDGE &nbsp;·&nbsp; BUILDING FOR IMPACT**
 
 </div>
-```
 
